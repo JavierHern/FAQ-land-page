@@ -1,80 +1,464 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
   <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
-
-  <title>Simple FAQ | devChallenges.io</title>
-
-  <!--You are welcome to delete these styles or modify them in your own stylesheet -->
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
-
-    body {
-      height: 100vh;
-    }
-
-    .header {}
-
-    .questions {
-      background-color: #D2D5DA;
-    }
-  </style>
+  <title>JavierDev | Desarrollo de Software a Medida</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
 </head>
 
 <body>
-  <!-- 
-    Frequently Asked Questions
-  
-    Browse through the most frequently asked questions
-  
-    How can I track my order?
-  
-    You can track your order using the following steps
-  
-    Go to the Order Tracking page.
-  
-    Enter your order number and email address.
-  
-    Click on the Track Order button to view the current status of your shipment.
-  
-    If you encounter any issues, please visit our Help Center.
-  
-    What is your return policy?
-  
-    We offer a 30-day return policy on most items. Here are some key points
-  
-    Items must be in original condition
-  
-    Unworn, unused, and unwashed.
-  
-    Include original packaging and tags
-  
-    All items should be returned with their original packaging and tags.
-  
-    Proof of purchase
-  
-    A receipt or proof of purchase is required.
-  
-    For more detailed information, read our full Return Policy.
-  
-  -->
 
-  <div class="header">
-    <h1 class="header-title"> Frequently Asked Questions
-    </h1>
-    <p class="header-body">Browse through</p>
-  </div>
-  <div class="questions">
-    <h2 class="questions-title">How can I track my order?</h2>
-  </div>
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#" class="navbar__logo">&lt;JavierDev /&gt;</a>
+      <button class="navbar__toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="navbar__menu" id="navMenu">
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#proceso">Proceso</a></li>
+        <li><a href="#tech">Tecnologias</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contacto" class="btn btn--small">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <header class="hero" id="hero">
+    <div class="container hero__inner">
+      <p class="hero__tag">Desarrollo de Software a Medida</p>
+      <h1 class="hero__title">Transformo tus ideas en <span class="highlight">aplicaciones web</span> que impulsan tu negocio</h1>
+      <p class="hero__subtitle">Diseno y desarrollo soluciones digitales personalizadas: desde plataformas SaaS hasta sistemas internos de gestion. Codigo limpio, escalable y orientado a resultados.</p>
+      <div class="hero__actions">
+        <a href="#contacto" class="btn btn--primary">Hablemos de tu proyecto</a>
+        <a href="#proyectos" class="btn btn--outline">Ver proyectos</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__number">+50</span>
+          <span class="stat__label">Proyectos entregados</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">+8</span>
+          <span class="stat__label">Anos de experiencia</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number">99%</span>
+          <span class="stat__label">Clientes satisfechos</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== SERVICIOS ========== -->
+  <section class="servicios" id="servicios">
+    <div class="container">
+      <p class="section__tag">Lo que hago</p>
+      <h2 class="section__title">Servicios de desarrollo</h2>
+      <p class="section__subtitle">Soluciones completas de software adaptadas a las necesidades reales de tu negocio.</p>
+      <div class="servicios__grid">
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Aplicaciones Web</h3>
+          <p class="card__text">Plataformas web completas con interfaces modernas, APIs robustas y arquitectura escalable. SPAs, dashboards y portales corporativos.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Plataformas SaaS</h3>
+          <p class="card__text">Productos SaaS multi-tenant con suscripciones, gestion de usuarios, analytics y toda la infraestructura necesaria para escalar.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+              <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Sistemas de Gestion</h3>
+          <p class="card__text">ERPs, CRMs y herramientas internas personalizadas que automatizan procesos y mejoran la productividad de tu equipo.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M18 20V10M12 20V4M6 20v-6"/>
+            </svg>
+          </div>
+          <h3 class="card__title">APIs & Integraciones</h3>
+          <p class="card__text">Diseno e implementacion de APIs RESTful y GraphQL. Integracion con servicios de terceros, pasarelas de pago y sistemas legacy.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Consultoria Tecnica</h3>
+          <p class="card__text">Auditoria de codigo, mejora de rendimiento, migracion tecnologica y asesoria en arquitectura de software para tu equipo.</p>
+        </div>
+
+        <div class="card">
+          <div class="card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-4 0v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 010-4h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 012.83-2.83l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 014 0v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 010 4h-.09a1.65 1.65 0 00-1.51 1z"/>
+            </svg>
+          </div>
+          <h3 class="card__title">Mantenimiento & Soporte</h3>
+          <p class="card__text">Soporte continuo, actualizaciones de seguridad, monitoreo y evolucion de tu aplicacion para mantenerla siempre al dia.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROCESO ========== -->
+  <section class="proceso" id="proceso">
+    <div class="container">
+      <p class="section__tag">Como trabajo</p>
+      <h2 class="section__title">Proceso de desarrollo</h2>
+      <p class="section__subtitle">Un proceso transparente y colaborativo que garantiza resultados de calidad.</p>
+      <div class="proceso__grid">
+        <div class="paso">
+          <div class="paso__number">01</div>
+          <h3 class="paso__title">Descubrimiento</h3>
+          <p class="paso__text">Analizo tus necesidades, objetivos de negocio y usuarios finales. Definimos juntos el alcance y la hoja de ruta del proyecto.</p>
+        </div>
+        <div class="paso">
+          <div class="paso__number">02</div>
+          <h3 class="paso__title">Diseno & Prototipo</h3>
+          <p class="paso__text">Creo wireframes y prototipos interactivos para validar la experiencia de usuario antes de escribir una sola linea de codigo.</p>
+        </div>
+        <div class="paso">
+          <div class="paso__number">03</div>
+          <h3 class="paso__title">Desarrollo</h3>
+          <p class="paso__text">Desarrollo iterativo con entregas frecuentes. Codigo limpio, testing automatizado y revision continua del progreso contigo.</p>
+        </div>
+        <div class="paso">
+          <div class="paso__number">04</div>
+          <h3 class="paso__title">Lanzamiento</h3>
+          <p class="paso__text">Despliegue en produccion, configuracion de infraestructura, monitoreo y acompanamiento post-lanzamiento para asegurar el exito.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TECNOLOGIAS ========== -->
+  <section class="tech" id="tech">
+    <div class="container">
+      <p class="section__tag">Mi stack</p>
+      <h2 class="section__title">Tecnologias</h2>
+      <p class="section__subtitle">Herramientas modernas y probadas para construir software robusto y escalable.</p>
+      <div class="tech__grid">
+        <div class="tech__group">
+          <h3 class="tech__group-title">Frontend</h3>
+          <div class="tech__tags">
+            <span class="tag">React</span>
+            <span class="tag">Next.js</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Vue.js</span>
+            <span class="tag">Tailwind CSS</span>
+            <span class="tag">HTML5 / CSS3</span>
+          </div>
+        </div>
+        <div class="tech__group">
+          <h3 class="tech__group-title">Backend</h3>
+          <div class="tech__tags">
+            <span class="tag">Node.js</span>
+            <span class="tag">Python</span>
+            <span class="tag">Express</span>
+            <span class="tag">NestJS</span>
+            <span class="tag">GraphQL</span>
+            <span class="tag">REST APIs</span>
+          </div>
+        </div>
+        <div class="tech__group">
+          <h3 class="tech__group-title">Bases de Datos</h3>
+          <div class="tech__tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">Redis</span>
+            <span class="tag">MySQL</span>
+          </div>
+        </div>
+        <div class="tech__group">
+          <h3 class="tech__group-title">DevOps & Cloud</h3>
+          <div class="tech__tags">
+            <span class="tag">AWS</span>
+            <span class="tag">Docker</span>
+            <span class="tag">CI/CD</span>
+            <span class="tag">Vercel</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Linux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PROYECTOS ========== -->
+  <section class="proyectos" id="proyectos">
+    <div class="container">
+      <p class="section__tag">Portfolio</p>
+      <h2 class="section__title">Proyectos destacados</h2>
+      <p class="section__subtitle">Algunos de los proyectos en los que he trabajado recientemente.</p>
+      <div class="proyectos__grid">
+
+        <div class="proyecto">
+          <div class="proyecto__img" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+            <div class="proyecto__overlay">
+              <span class="tag tag--light">SaaS</span>
+              <span class="tag tag--light">React</span>
+              <span class="tag tag--light">Node.js</span>
+            </div>
+          </div>
+          <div class="proyecto__info">
+            <h3 class="proyecto__title">TaskFlow Pro</h3>
+            <p class="proyecto__text">Plataforma SaaS de gestion de proyectos con tableros Kanban, seguimiento de tiempo, reportes automatizados e integracion con Slack y GitHub.</p>
+          </div>
+        </div>
+
+        <div class="proyecto">
+          <div class="proyecto__img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+            <div class="proyecto__overlay">
+              <span class="tag tag--light">E-commerce</span>
+              <span class="tag tag--light">Next.js</span>
+              <span class="tag tag--light">Stripe</span>
+            </div>
+          </div>
+          <div class="proyecto__info">
+            <h3 class="proyecto__title">ShopNest</h3>
+            <p class="proyecto__text">Plataforma e-commerce multi-vendor con pasarela de pagos, gestion de inventario, panel de administracion y sistema de reviews.</p>
+          </div>
+        </div>
+
+        <div class="proyecto">
+          <div class="proyecto__img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+            <div class="proyecto__overlay">
+              <span class="tag tag--light">Dashboard</span>
+              <span class="tag tag--light">Vue.js</span>
+              <span class="tag tag--light">Python</span>
+            </div>
+          </div>
+          <div class="proyecto__info">
+            <h3 class="proyecto__title">DataPulse Analytics</h3>
+            <p class="proyecto__text">Dashboard de analytics en tiempo real con visualizacion de datos, alertas configurables, exportacion de reportes y API publica.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <p class="section__tag">Dudas frecuentes</p>
+      <h2 class="section__title">Preguntas frecuentes</h2>
+      <p class="section__subtitle">Respuestas a las preguntas mas comunes sobre mi proceso de trabajo.</p>
+      <div class="faq__list">
+
+        <details class="faq__item" open>
+          <summary class="faq__question">
+            <span>Como es el proceso para iniciar un proyecto?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="faq__answer">
+            <p>Todo comienza con una reunion inicial gratuita donde analizamos tus necesidades, objetivos y presupuesto. Luego preparo una propuesta detallada con alcance, cronograma y costo. Una vez aprobada, comenzamos con la fase de descubrimiento y diseno antes de pasar al desarrollo.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Cuanto cuesta desarrollar una aplicacion web?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="faq__answer">
+            <p>El costo depende de la complejidad, funcionalidades y plazos del proyecto. Trabajo con presupuestos cerrados o por hora segun lo que mejor se adapte. En la reunion inicial te doy una estimacion clara y sin compromisos.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Que tecnologias utilizas y por que?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="faq__answer">
+            <p>Elijo la tecnologia mas adecuada para cada proyecto. Para la mayoria de aplicaciones web uso React o Next.js en el frontend y Node.js en el backend, con PostgreSQL como base de datos. Pero si tu proyecto requiere otra tecnologia, puedo adaptarme.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Ofreces mantenimiento despues del lanzamiento?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="faq__answer">
+            <p>Si. Ofrezco planes de mantenimiento mensual que incluyen actualizaciones de seguridad, correccion de bugs, monitoreo de rendimiento y pequenas mejoras. Tambien puedo trabajar en nuevas funcionalidades de forma continua.</p>
+          </div>
+        </details>
+
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Puedo ver el progreso del proyecto durante el desarrollo?</span>
+            <svg class="faq__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M6 9l6 6 6-6"/></svg>
+          </summary>
+          <div class="faq__answer">
+            <p>Por supuesto. Trabajo con metodologias agiles y entregas incrementales. Tendras acceso a un entorno de staging donde puedes ver los avances en tiempo real, y hacemos reuniones regulares de seguimiento para revisar el progreso juntos.</p>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CTA / CONTACTO ========== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <div class="contacto__inner">
+        <p class="section__tag">Empecemos</p>
+        <h2 class="contacto__title">Tienes un proyecto en mente?</h2>
+        <p class="contacto__text">Cuentame tu idea y exploremos juntos como convertirla en realidad. La primera consulta es gratuita y sin compromiso.</p>
+        <form class="contacto__form" id="contactForm">
+          <div class="form__row">
+            <div class="form__group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+            </div>
+            <div class="form__group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+            </div>
+          </div>
+          <div class="form__group">
+            <label for="proyecto">Tipo de proyecto</label>
+            <select id="proyecto" name="proyecto">
+              <option value="">Selecciona una opcion</option>
+              <option value="webapp">Aplicacion Web</option>
+              <option value="saas">Plataforma SaaS</option>
+              <option value="ecommerce">E-commerce</option>
+              <option value="gestion">Sistema de Gestion</option>
+              <option value="api">API / Integracion</option>
+              <option value="consultoria">Consultoria Tecnica</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form__group">
+            <label for="mensaje">Cuentame sobre tu proyecto</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Describe brevemente tu idea, objetivos y cualquier detalle relevante..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full">Enviar mensaje</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo">&lt;JavierDev /&gt;</a>
+        <p>Desarrollo de software a medida para negocios que quieren crecer.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegacion</h4>
+        <ul>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#proceso">Proceso</a></li>
+          <li><a href="#tech">Tecnologias</a></li>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:hola@javierdev.com">hola@javierdev.com</a></li>
+          <li><a href="#">LinkedIn</a></li>
+          <li><a href="#">GitHub</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2026 JavierDev. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const navMenu = document.getElementById('navMenu');
+    navToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('navbar__menu--open');
+      navToggle.classList.toggle('navbar__toggle--active');
+    });
+
+    // Close menu on link click
+    navMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navMenu.classList.remove('navbar__menu--open');
+        navToggle.classList.remove('navbar__toggle--active');
+      });
+    });
+
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('navbar--scrolled', window.scrollY > 50);
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+
+    // Form handling
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button[type="submit"]');
+      btn.textContent = 'Mensaje enviado!';
+      btn.disabled = true;
+      btn.style.opacity = '0.7';
+      setTimeout(() => {
+        btn.textContent = 'Enviar mensaje';
+        btn.disabled = false;
+        btn.style.opacity = '1';
+        this.reset();
+      }, 3000);
+    });
+  </script>
+
 </body>
-
 </html>
